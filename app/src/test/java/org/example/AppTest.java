@@ -22,6 +22,7 @@ class AppTest {
 	
 	@Test
 	void checkSelectedNumberFalse() {
+		var app = new App();
 		asssertFalse(pick < 0 && pick > 4);
 	}
 }
