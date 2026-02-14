@@ -7,8 +7,8 @@ public class App {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        boolean exit = false;
-        while (!exit) {
+        boolean clear = false;
+        while (!clear) {
             System.out.println("1 - Add task to complete");
             System.out.println("2 - View incomplete tasks");
             System.out.println("3 - Remove completed task");
@@ -29,8 +29,7 @@ public class App {
                     removeTask(scanner);
                     break;
                 case 4:
-                    exit = true;
-                    removeTask(scanner);
+                    clear = true;
                     break;
                 default:
                     System.out.println("Enter Valid Number.");
